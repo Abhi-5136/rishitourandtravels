@@ -64,6 +64,14 @@
     <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
+    <!--mobile app capability -->
+    <link rel="manifest" href="/manifest.json">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Rishi Travels">
+   <link rel="apple-touch-icon" href="/icon-192.png">
+
     <!-- google adsense-->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7507283363091748"
      crossorigin="anonymous"></script>
@@ -1142,6 +1150,13 @@
 
     <!-- Template Javascript -->
     <script defer src="js/main.js"></script>
+    <script>
+    if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("/sw.js");
+    });
+  }
+</script>
 </body>
 
 
